@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction | Facial Recognition Technology</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Facial Recognition Technology</h1>
+        <p>Exploring Security, Privacy, and Ethics</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="introduction.html">Introduction</a>
+        <a href="airport-security.html">Airport Security</a>
+        <a href="law-enforcement.html">Law Enforcement</a>
+        <a href="ethics.html">Ethical Analysis</a>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <h2>01 | Introduction</h2>
+            <p>Understanding what facial recognition technology is, how it works, and why its widespread adoption raises critical questions for society.</p>
+        </section>
+
+        <section>
+            <h2>What Is Facial Recognition?</h2>
+            <p>Facial Recognition is a type of biometric system which matches or identifies an individual through analysis and comparison of the individual’s facial characteristics in an image or video frame. Facial Recognition is often found in areas of artificial intelligence and surveillance, and it has two primary uses:</p>
+            <ul>
+                <li><strong>Verification (1:1 Matching):</strong> This matches the person you are presenting against one pre-stored image of that individual. For example, you unlock a phone by presenting your face to match an existing image of yours, or check in for air travel by matching a passport photo to that traveler’s live face.</li>
+                <li><strong>Identification (1:N Matching):</strong> In this case, a face is matched against a number of pre-stored images, potentially in the thousands or millions. These matches could be occurring without the consent of the individual. An example use would be law enforcement matching a suspect to stored images from a public security camera.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>How Facial Recognition Works</h2>
+            <p>Facial recognition uses deep learning—more specifically convolutional neural networks (CNNs) and computer vision—in order to transform an image of a person into data. The process follows four main steps:</p>
+            <ol>
+                <li><strong>Face Detection:</strong> Identifying a face within an image or video and detaching that face from any other irrelevant content, regardless of whether the individual is facing the camera or not.</li>
+                <li><strong>Alignment &amp; Mapping:</strong> The face is aligned and nodal points (geometric data of the face such as the distance between the eyes, the shape of the jaw, the depth of the eye sockets, and the width of the nose) are mapped. This also includes compensation for variations in lighting and angle of the image.</li>
+                <li><strong>Feature Extraction:</strong> Data extraction takes place to produce an embedding, or faceprint, from the mapped nodal points.</li>
+                <li><strong>Matching:</strong> The data produced is matched against a stored template or database, and a confidence level is generated for a match or no match.</li>
+            </ol>
+
+            <figure>
+                <img src="facialrecogintro.png" alt="Diagram showing how facial recognition works">
+                <figcaption>
+                    Image source: <a href="https://learn.g2.com/facial-recognition" target="_blank" rel="noopener noreferrer">G2 Learn Hub – Facial Recognition</a>
+                </figcaption>
+            </figure>
+        </section>
+
+        <section>
+            <h2>Why We Chose This Technology</h2>
+            <p>Facial recognition was picked as our technology to study due to its balance of daily application and serious ethical implications. Facial recognition is already in use in many areas of society such as unlocking personal devices, photo tagging, border control, and public space monitoring. This is in contrast to other new technologies which may be novel but are yet to be widely implemented.</p>
+            <p>Facial recognition is particularly concerning as biometric data cannot be changed like a password or a credit card number. If a password or a credit card number is compromised it can be changed, but a facial image is permanent. Therefore, by studying this we can attempt to address the issue of how much security is required—and at what cost.</p>
+        </section>
+
+        <section>
+            <h2>Societal Impact Today</h2>
+            <p>Facial recognition is beginning to affect privacy, utility, and security in society today. Proponents suggest that facial recognition provides greater utility in high-throughput situations, lessens instances of fraud, and allows for faster identification. Critics argue that the use of facial recognition removes anonymity in public and makes informed consent very difficult.</p>
+            <p>Further issues arise from bias in the algorithms themselves. Several independent studies have found that some facial recognition systems display significantly higher error rates when identifying individuals with darker skin or women. This poses a significant problem when implementing facial recognition in security or entry situations, as it could lead to incorrect identifications. Implementation in both the private and public sectors also appears to have outpaced efforts to protect privacy.</p>
+        </section>
+
+        <section>
+            <h2>References</h2>
+            <ul>
+                <li>Almeida, D., Shmarko, K., &amp; Lomas, E. (2021). The ethics of facial recognition technologies, surveillance, and accountability in an age of artificial intelligence: a comparative analysis of US, EU, and UK regulatory frameworks. <em>AI and Ethics</em>, 2, 377–387. <a href="https://doi.org/10.1007/s43681-021-00077-w" target="_blank" rel="noopener noreferrer">https://doi.org/10.1007/s43681-021-00077-w</a></li>
+                <li>Wang, M., &amp; Deng, W. (2018). Deep Face Recognition: A Survey. <em>Neurocomputing</em>, 2021, 429:215-244. <a href="https://doi.org/10.1016/j.neucom.2020.10.081" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.neucom.2020.10.081</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>George Mason University | IT 304 Final Project</p>
+        <p>Nicolas, Nadia, Alisha, and John</p>
+        <p>Fall 2026</p>
+    </footer>
+
+</body>
+</html>
